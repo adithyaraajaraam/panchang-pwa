@@ -1,19 +1,19 @@
 {
-  "date": "2026-11-28",
-  "weekday": "Saturday",
+  "date": "2026-11-29",
+  "weekday": "Sunday",
   "sunrise": "06:13",
   "sunset": "17:39",
   "rahuKalam": {
-    "start": "09:05",
-    "end": "10:30"
-  },
-  "yamagandam": {
-    "start": "13:22",
-    "end": "14:48"
-  },
-  "gulikai": {
     "start": "16:13",
     "end": "17:39"
+  },
+  "yamagandam": {
+    "start": "11:56",
+    "end": "13:22"
+  },
+  "gulikai": {
+    "start": "14:48",
+    "end": "16:13"
   },
   "abhijit": {
     "start": "11:32",
@@ -21,122 +21,122 @@
   },
   "horas": [
     {
-      "planet": "Saturn",
+      "planet": "Sun",
       "start": "06:13",
       "end": "07:10"
     },
     {
-      "planet": "Jupiter",
+      "planet": "Venus",
       "start": "07:10",
       "end": "08:07"
     },
     {
-      "planet": "Mars",
+      "planet": "Mercury",
       "start": "08:07",
       "end": "09:05"
     },
     {
-      "planet": "Sun",
+      "planet": "Moon",
       "start": "09:05",
       "end": "10:02"
     },
     {
-      "planet": "Venus",
+      "planet": "Saturn",
       "start": "10:02",
       "end": "10:59"
     },
     {
-      "planet": "Mercury",
+      "planet": "Jupiter",
       "start": "10:59",
       "end": "11:56"
     },
     {
-      "planet": "Moon",
+      "planet": "Mars",
       "start": "11:56",
       "end": "12:53"
     },
     {
-      "planet": "Saturn",
+      "planet": "Sun",
       "start": "12:53",
       "end": "13:50"
     },
     {
-      "planet": "Jupiter",
+      "planet": "Venus",
       "start": "13:50",
       "end": "14:48"
     },
     {
-      "planet": "Mars",
+      "planet": "Mercury",
       "start": "14:48",
       "end": "15:45"
     },
     {
-      "planet": "Sun",
+      "planet": "Moon",
       "start": "15:45",
       "end": "16:42"
     },
     {
-      "planet": "Venus",
+      "planet": "Saturn",
       "start": "16:42",
       "end": "17:39"
     },
     {
-      "planet": "Mercury",
+      "planet": "Jupiter",
       "start": "17:39",
       "end": "18:42"
     },
     {
-      "planet": "Moon",
+      "planet": "Mars",
       "start": "18:42",
       "end": "19:45"
     },
     {
-      "planet": "Saturn",
+      "planet": "Sun",
       "start": "19:45",
       "end": "20:48"
     },
     {
-      "planet": "Jupiter",
+      "planet": "Venus",
       "start": "20:48",
       "end": "21:50"
     },
     {
-      "planet": "Mars",
+      "planet": "Mercury",
       "start": "21:50",
       "end": "22:53"
     },
     {
-      "planet": "Sun",
+      "planet": "Moon",
       "start": "22:53",
       "end": "23:56"
     },
     {
-      "planet": "Venus",
+      "planet": "Saturn",
       "start": "23:56",
       "end": "00:59"
     },
     {
-      "planet": "Mercury",
+      "planet": "Jupiter",
       "start": "00:59",
       "end": "02:02"
     },
     {
-      "planet": "Moon",
+      "planet": "Mars",
       "start": "02:02",
       "end": "03:05"
     },
     {
-      "planet": "Saturn",
+      "planet": "Sun",
       "start": "03:05",
       "end": "04:07"
     },
     {
-      "planet": "Jupiter",
+      "planet": "Venus",
       "start": "04:07",
       "end": "05:10"
     },
     {
-      "planet": "Mars",
+      "planet": "Mercury",
       "start": "05:10",
       "end": "06:13"
     }
@@ -144,65 +144,65 @@
   "gowri": [
     {
       "period": "day",
-      "en": "Soram",
-      "ta": "சோரம்",
-      "quality": "bad",
-      "start": "06:13",
-      "end": "07:39"
-    },
-    {
-      "period": "day",
       "en": "Uthi",
       "ta": "உத்தி",
       "quality": "good",
-      "start": "07:39",
-      "end": "09:05"
-    },
-    {
-      "period": "day",
-      "en": "Visham",
-      "ta": "விஷம்",
-      "quality": "bad",
-      "start": "09:05",
-      "end": "10:30"
+      "start": "06:13",
+      "end": "07:39"
     },
     {
       "period": "day",
       "en": "Amirdha",
       "ta": "அமிர்தம்",
       "quality": "good",
-      "start": "10:30",
-      "end": "11:56"
+      "start": "07:39",
+      "end": "09:05"
     },
     {
       "period": "day",
       "en": "Rogam",
       "ta": "ரோகம்",
       "quality": "bad",
-      "start": "11:56",
-      "end": "13:22"
+      "start": "09:05",
+      "end": "10:30"
     },
     {
       "period": "day",
       "en": "Laabam",
       "ta": "லாபம்",
       "quality": "good",
-      "start": "13:22",
-      "end": "14:48"
+      "start": "10:30",
+      "end": "11:56"
     },
     {
       "period": "day",
       "en": "Dhanam",
       "ta": "தனம்",
       "quality": "good",
-      "start": "14:48",
-      "end": "16:13"
+      "start": "11:56",
+      "end": "13:22"
     },
     {
       "period": "day",
       "en": "Sugam",
       "ta": "சுகம்",
       "quality": "good",
+      "start": "13:22",
+      "end": "14:48"
+    },
+    {
+      "period": "day",
+      "en": "Soram",
+      "ta": "சோரம்",
+      "quality": "bad",
+      "start": "14:48",
+      "end": "16:13"
+    },
+    {
+      "period": "day",
+      "en": "Visham",
+      "ta": "விஷம்",
+      "quality": "bad",
       "start": "16:13",
       "end": "17:39"
     },
