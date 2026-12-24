@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-24",
-  "weekday": "Thursday",
+  "date": "2026-12-25",
+  "weekday": "Friday",
   "sunrise": "06:27",
-  "sunset": "17:48",
+  "sunset": "17:49",
   "rahuKalam": {
-    "start": "13:33",
-    "end": "14:58"
+    "start": "10:43",
+    "end": "12:08"
   },
   "yamagandam": {
-    "start": "06:27",
-    "end": "07:52"
+    "start": "14:59",
+    "end": "16:24"
   },
   "gulikai": {
-    "start": "09:17",
-    "end": "10:42"
+    "start": "07:52",
+    "end": "09:18"
   },
   "abhijit": {
     "start": "11:44",
@@ -21,122 +21,122 @@
   },
   "horas": [
     {
-      "planet": "Jupiter",
+      "planet": "Venus",
       "start": "06:27",
       "end": "07:24"
     },
     {
-      "planet": "Mars",
+      "planet": "Mercury",
       "start": "07:24",
       "end": "08:21"
     },
     {
-      "planet": "Sun",
+      "planet": "Moon",
       "start": "08:21",
-      "end": "09:17"
+      "end": "09:18"
     },
     {
-      "planet": "Venus",
-      "start": "09:17",
+      "planet": "Saturn",
+      "start": "09:18",
       "end": "10:14"
     },
     {
-      "planet": "Mercury",
+      "planet": "Jupiter",
       "start": "10:14",
       "end": "11:11"
     },
     {
-      "planet": "Moon",
+      "planet": "Mars",
       "start": "11:11",
       "end": "12:08"
     },
     {
-      "planet": "Saturn",
-      "start": "12:08",
-      "end": "13:04"
-    },
-    {
-      "planet": "Jupiter",
-      "start": "13:04",
-      "end": "14:01"
-    },
-    {
-      "planet": "Mars",
-      "start": "14:01",
-      "end": "14:58"
-    },
-    {
       "planet": "Sun",
-      "start": "14:58",
-      "end": "15:55"
+      "start": "12:08",
+      "end": "13:05"
     },
     {
       "planet": "Venus",
-      "start": "15:55",
-      "end": "16:51"
+      "start": "13:05",
+      "end": "14:02"
     },
     {
       "planet": "Mercury",
-      "start": "16:51",
-      "end": "17:48"
+      "start": "14:02",
+      "end": "14:59"
     },
     {
       "planet": "Moon",
-      "start": "17:48",
-      "end": "18:51"
+      "start": "14:59",
+      "end": "15:55"
     },
     {
       "planet": "Saturn",
-      "start": "18:51",
-      "end": "19:55"
+      "start": "15:55",
+      "end": "16:52"
     },
     {
       "planet": "Jupiter",
-      "start": "19:55",
-      "end": "20:58"
+      "start": "16:52",
+      "end": "17:49"
     },
     {
       "planet": "Mars",
-      "start": "20:58",
-      "end": "22:01"
+      "start": "17:49",
+      "end": "18:52"
     },
     {
       "planet": "Sun",
-      "start": "22:01",
-      "end": "23:04"
+      "start": "18:52",
+      "end": "19:55"
     },
     {
       "planet": "Venus",
-      "start": "23:04",
-      "end": "00:08"
+      "start": "19:55",
+      "end": "20:59"
     },
     {
       "planet": "Mercury",
+      "start": "20:59",
+      "end": "22:02"
+    },
+    {
+      "planet": "Moon",
+      "start": "22:02",
+      "end": "23:05"
+    },
+    {
+      "planet": "Saturn",
+      "start": "23:05",
+      "end": "00:08"
+    },
+    {
+      "planet": "Jupiter",
       "start": "00:08",
       "end": "01:11"
     },
     {
-      "planet": "Moon",
+      "planet": "Mars",
       "start": "01:11",
       "end": "02:14"
     },
     {
-      "planet": "Saturn",
+      "planet": "Sun",
       "start": "02:14",
-      "end": "03:17"
+      "end": "03:18"
     },
     {
-      "planet": "Jupiter",
-      "start": "03:17",
+      "planet": "Venus",
+      "start": "03:18",
       "end": "04:21"
     },
     {
-      "planet": "Mars",
+      "planet": "Mercury",
       "start": "04:21",
       "end": "05:24"
     },
     {
-      "planet": "Sun",
+      "planet": "Moon",
       "start": "05:24",
       "end": "06:27"
     }
@@ -144,34 +144,34 @@
   "gowri": [
     {
       "period": "day",
-      "en": "Dhanam",
-      "ta": "தனம்",
+      "en": "Sugam",
+      "ta": "சுகம்",
       "quality": "good",
       "start": "06:27",
       "end": "07:52"
     },
     {
       "period": "day",
-      "en": "Sugam",
-      "ta": "சுகம்",
-      "quality": "good",
-      "start": "07:52",
-      "end": "09:17"
-    },
-    {
-      "period": "day",
       "en": "Soram",
       "ta": "சோரம்",
       "quality": "bad",
-      "start": "09:17",
-      "end": "10:42"
+      "start": "07:52",
+      "end": "09:18"
     },
     {
       "period": "day",
       "en": "Uthi",
       "ta": "உத்தி",
       "quality": "good",
-      "start": "10:42",
+      "start": "09:18",
+      "end": "10:43"
+    },
+    {
+      "period": "day",
+      "en": "Visham",
+      "ta": "விஷம்",
+      "quality": "bad",
+      "start": "10:43",
       "end": "12:08"
     },
     {
@@ -184,89 +184,89 @@
     },
     {
       "period": "day",
-      "en": "Visham",
-      "ta": "விஷம்",
+      "en": "Rogam",
+      "ta": "ரோகம்",
       "quality": "bad",
       "start": "13:33",
-      "end": "14:58"
-    },
-    {
-      "period": "day",
-      "en": "Rogam",
-      "ta": "ரோகம்",
-      "quality": "bad",
-      "start": "14:58",
-      "end": "16:23"
+      "end": "14:59"
     },
     {
       "period": "day",
       "en": "Laabam",
       "ta": "லாபம்",
       "quality": "good",
-      "start": "16:23",
-      "end": "17:48"
+      "start": "14:59",
+      "end": "16:24"
     },
     {
-      "period": "night",
-      "en": "Amirdha",
-      "ta": "அமிர்தம்",
+      "period": "day",
+      "en": "Dhanam",
+      "ta": "தனம்",
       "quality": "good",
-      "start": "17:48",
-      "end": "19:23"
+      "start": "16:24",
+      "end": "17:49"
     },
     {
       "period": "night",
       "en": "Rogam",
       "ta": "ரோகம்",
       "quality": "bad",
-      "start": "19:23",
-      "end": "20:58"
+      "start": "17:49",
+      "end": "19:24"
     },
     {
       "period": "night",
       "en": "Laabam",
       "ta": "லாபம்",
       "quality": "good",
-      "start": "20:58",
-      "end": "22:33"
+      "start": "19:24",
+      "end": "20:59"
     },
     {
       "period": "night",
       "en": "Dhanam",
       "ta": "தனம்",
       "quality": "good",
-      "start": "22:33",
-      "end": "00:08"
+      "start": "20:59",
+      "end": "22:33"
     },
     {
       "period": "night",
       "en": "Sugam",
       "ta": "சுகம்",
       "quality": "good",
-      "start": "00:08",
-      "end": "01:42"
+      "start": "22:33",
+      "end": "00:08"
     },
     {
       "period": "night",
       "en": "Soram",
       "ta": "சோரம்",
       "quality": "bad",
-      "start": "01:42",
-      "end": "03:17"
+      "start": "00:08",
+      "end": "01:43"
     },
     {
       "period": "night",
       "en": "Uthi",
       "ta": "உத்தி",
       "quality": "good",
-      "start": "03:17",
-      "end": "04:52"
+      "start": "01:43",
+      "end": "03:18"
     },
     {
       "period": "night",
       "en": "Visham",
       "ta": "விஷம்",
       "quality": "bad",
+      "start": "03:18",
+      "end": "04:52"
+    },
+    {
+      "period": "night",
+      "en": "Amirdha",
+      "ta": "அமிர்தம்",
+      "quality": "good",
       "start": "04:52",
       "end": "06:27"
     }
@@ -338,7 +338,7 @@
         }
       },
       "start": "08:43",
-      "end": "10:59"
+      "end": "11:00"
     },
     {
       "period": "day",
@@ -371,7 +371,7 @@
           "quality": "medium"
         }
       },
-      "start": "10:59",
+      "start": "11:00",
       "end": "13:16"
     },
     {
@@ -406,7 +406,7 @@
         }
       },
       "start": "13:16",
-      "end": "15:32"
+      "end": "15:33"
     },
     {
       "period": "day",
@@ -439,8 +439,8 @@
           "quality": "good"
         }
       },
-      "start": "15:32",
-      "end": "17:48"
+      "start": "15:33",
+      "end": "17:49"
     },
     {
       "period": "night",
@@ -473,8 +473,8 @@
           "quality": "good"
         }
       },
-      "start": "17:48",
-      "end": "20:20"
+      "start": "17:49",
+      "end": "20:21"
     },
     {
       "period": "night",
@@ -507,7 +507,7 @@
           "quality": "good"
         }
       },
-      "start": "20:20",
+      "start": "20:21",
       "end": "22:52"
     },
     {
@@ -542,7 +542,7 @@
         }
       },
       "start": "22:52",
-      "end": "01:23"
+      "end": "01:24"
     },
     {
       "period": "night",
@@ -575,7 +575,7 @@
           "quality": "orange"
         }
       },
-      "start": "01:23",
+      "start": "01:24",
       "end": "03:55"
     },
     {
